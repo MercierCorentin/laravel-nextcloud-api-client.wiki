@@ -93,7 +93,7 @@ Possible keys:
 - website
 - twitter
 - password
-## disable User 
+## Disable User 
 ```php
     /**
      * method to disable nextcloud user
@@ -142,8 +142,122 @@ Possible keys:
     UserApi::deleteUser(string $userid)
 ```
 
-## Resend welcome email
+## Get user's group
 ```php
-NextcloudApi::welcome($username);
+    /**
+     * method to get nextcloud user's groups
+     *
+     * @param $userid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    groups: array with all user's group
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::getUserGroups(string $userid);
 ```
 
+## Add User to Group
+```php
+    /**
+     * method to add nextcloud user to a group
+     *
+     * @param $userid | string
+     * @param $groupid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::addUserToGroup(string $userid, string $groupid);
+```
+## Remove user from group
+```php
+    /**
+     * method to remove nextcloud user to a group
+     *
+     * @param $userid | string
+     * @param $groupid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::deleteUserFromGroup(string $userid, string $groupid);
+```
+## Promote User subadmin
+```php
+    /**
+     * method to promote nextcloud user to group subadmin
+     *
+     * @param $userid | string
+     * @param $groupid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::promoteUserSubadmin(string $userid, string $groupid);
+```
+## Demote user subadmin
+```php
+    /**
+     * method to demote nextcloud user to group subadmin
+     *
+     * @param $userid | string
+     * @param $groupid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::demoteUserSubadmin(string $userid, string $groupid);
+```
+## Get user subadmin groups
+```php
+    /**
+     * method to get nextcloud user's groups where he is subadmin
+     *
+     * @param $userid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    subadmins: array with all user's group in wich he's subadmin
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::getUserSubadminGroups(string $userid);
+```
+## Resend welcome email
+```php
+    /**
+     * method to resend nextcloud welcome email
+     *
+     * @param $userid | string
+     * @return array [
+     *    success: is success request
+     *    message: comment message from nextcloud server
+     *    response | MercierCorentin\Nextcloud\Response: response object with details of nextcloud answer
+     *    ]
+     * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
+     * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
+     */
+    UserApi::welcome(string $userid);
+```
