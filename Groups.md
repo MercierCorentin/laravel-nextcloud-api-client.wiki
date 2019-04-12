@@ -32,7 +32,7 @@ Based on [Nextcloud's group api documentation](https://docs.nextcloud.com/server
      * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
      * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
      */
-    GroupApi::createGroup(string $groupid)
+    GroupApi::createGroup(string $groupid);
 ```
 ## Get group users
 ```php
@@ -49,7 +49,7 @@ Based on [Nextcloud's group api documentation](https://docs.nextcloud.com/server
      * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
      * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
      */
-    GroupApi::getGroupUsers(string $groupid)
+    GroupApi::getGroupUsers(string $groupid);
 ```
 ## Get group subadmins
 ```php
@@ -66,7 +66,7 @@ Based on [Nextcloud's group api documentation](https://docs.nextcloud.com/server
      * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
      * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
      */
-    GroupApi::getGroupSubadmins(string $groupid)
+    GroupApi::getGroupSubadmins(string $groupid);
 ```
 ## Delete Group
 ```php
@@ -82,5 +82,5 @@ Based on [Nextcloud's group api documentation](https://docs.nextcloud.com/server
      * @throws MercierCorentin\Nextcloud\Exceptions\XMLParseException
      * @throws MercierCorentin\Nextcloud\Exceptions\CurlException
      */
-    GroupApi::deleteGroup(string $groupid)
+    GroupApi::deleteGroup(string $groupid);
 ```
