@@ -1,3 +1,5 @@
+# Nextcloud group Api client
+Based on [Nextcloud's group api documentation](https://docs.nextcloud.com/server/16/admin_manual/configuration_user/instruction_set_for_groups.html)
 ## Search Groups
 ```php
     /**
