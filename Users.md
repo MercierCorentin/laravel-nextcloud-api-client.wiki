@@ -1,4 +1,4 @@
-### Create user:
+## Create user:
 ```php
     /**
      * method to create nextcloud user
@@ -30,7 +30,7 @@
         string $language = ''
     ) 
 ```
-### User list:
+## User list:
 ```php
     /**
      * method to get nextcloud user list
@@ -66,7 +66,7 @@
      */
     UserApi::getUserInfos(string $userid);
 ```
-### Edit user param:
+## Edit user param:
 ```php
     /**
      * method to edit nextcloud user parameters
@@ -142,7 +142,7 @@ Possible keys:
     UserApi::deleteUser(string $userid)
 ```
 
-### Resend welcome email
+## Resend welcome email
 ```php
 NextcloudApi::welcome($username);
 ```
