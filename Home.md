@@ -51,7 +51,7 @@ use MercierCorentin\Nextcloud\Exceptions\CurlException;
 
 try {
     // reqeust to API
-    NextcloudApi::editUser('rabbit','quota', '200 MB');
+    UserApi::editUser('rabbit','quota', '200 MB');
 } catch (XMLParseException $e) {
     // bad nextcloud answer
 } catch (CurlException $e) {
@@ -66,12 +66,12 @@ try {
 # multi-server usage
 
 ```php
-
-use MercierCorentin\Nextcloud\Api;
+// Exaple for UserApi
+use MercierCorentin\Nextcloud\User\UserApi;
 
 // ... 
-
-$api = new Api([
+// 
+$api = new UserApi([
     'baseUrl' => 'http://develop.localhost:3500',
     'login' => 'admin',
     'password' => '12345678',
@@ -86,6 +86,6 @@ $api = new Api([
 ]);
 
 
-$api->createUser( 'dummy', 'qwerty');
+$api->createUser( 'dummy', 'azerty');
 
 ```
