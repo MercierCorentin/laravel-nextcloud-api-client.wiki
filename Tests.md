@@ -4,6 +4,8 @@ This is a really quick documentation. Further details are coming soon.
 
 ## Run the tests 
 ### Preparation
+Install an empty nextcloud instance on your server.
+Then run on a remote computer:
 
 ```bash
 git clone https://github.com/MercierCorentin/laravel-nextcloud-api-client.git
@@ -23,7 +25,7 @@ Fill `phpunit.xml` file with the environnement variables at the end:
 
 ### Run 
 
-Install an empty nextcloud instance on your server.
+Then run these groups of tests in this order.
 
 ```bash
 ./vendor/bin/phpunit --group creation
