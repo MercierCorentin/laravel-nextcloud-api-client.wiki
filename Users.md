@@ -5,7 +5,7 @@ Subpart to manage Users
 ```php
 'aliases' => [
     // ...
-    'GroupApi' => MercierCorentin\Nextcloud\Facades\UserApi::class,
+    'UserApi' => MercierCorentin\Nextcloud\Facades\UserApi::class,
 ]
 ```
 - Update services providers in `config/app.php`:
